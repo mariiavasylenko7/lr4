@@ -3,38 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Лабораторна робота: Реєстрація користувача</title>
+    <title>Реєстрація читача бібліотеки</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="form-container">
-        <h2>Реєстрація (Фінал)</h2>
+        <h2>Запис до бібліотеки</h2>
         
         <form>
             <fieldset>
-                <legend>Особисті дані</legend>
+                <legend>Дані читача</legend>
                 
                 <div class="form-group">
-                    <label for="username">Нікнейм (Login):</label>
+                    <label for="username">Номер читацького квитка (ID):</label>
                     <input type="text" id="username" name="username" required 
                            pattern="[a-zA-Z0-9]+" 
-                           title="Використовуйте тільки латинські літери та цифри без пробілів"
-                           placeholder="user123">
+                           title="Використовуйте тільки латинські літери та цифри"
+                           placeholder="LIB-7890">
                 </div>
 
                 <div class="form-group">
-                    <label for="email">Електронна пошта:</label>
-                    <input type="email" id="email" name="email" required placeholder="example@mail.com">
+                    <label for="email">Контактна пошта:</label>
+                    <input type="email" id="email" name="email" required placeholder="reader@library.com">
                 </div>
 
                 <div class="form-group">
-                    <label for="country">Країна:</label>
-                    <select id="country" name="country" required>
-                        <option value="" disabled selected>Оберіть зі списку...</option>
-                        <option value="ua">Україна</option>
-                        <option value="pl">Польща</option>
-                        <option value="de">Німеччина</option>
-                        <option value="usa">США</option>
+                    <label for="category">Категорія читача:</label>
+                    <select id="category" name="category" required>
+                        <option value="" disabled selected>Оберіть статус...</option>
+                        <option value="student">Студент</option>
+                        <option value="teacher">Викладач</option>
+                        <option value="researcher">Науковий співробітник</option>
+                        <option value="other">Інше</option>
                     </select>
                 </div>
 
@@ -51,23 +51,23 @@
             </fieldset>
 
             <fieldset>
-                <legend>Додатково</legend>
+                <legend>Додаткова інформація</legend>
                 <div class="form-group">
-                    <label for="comment">Про себе (коментар):</label>
-                    <textarea id="comment" name="comment" rows="4" placeholder="Напишіть щось про себе..."></textarea>
+                    <label for="interests">Наукові інтереси або улюблені жанри:</label>
+                    <textarea id="interests" name="interests" rows="4" placeholder="Наприклад: Класична література, Квантова фізика..."></textarea>
                 </div>
             </fieldset>
 
             <fieldset>
-                <legend>Безпека</legend>
+                <legend>Доступ до особистого кабінету</legend>
                 <div class="form-group">
                     <label for="password">Пароль (мін. 8 символів):</label>
                     <input type="password" id="password" name="password" 
-                           minlength="8" required autocomplete="new-password" placeholder="Введіть пароль">
+                           minlength="8" required autocomplete="new-password" placeholder="Створіть пароль">
                 </div>
 
                 <div class="form-group">
-                    <label for="password_confirm">Повторіть пароль:</label>
+                    <label for="password_confirm">Підтвердіть пароль:</label>
                     <input type="password" id="password_confirm" name="password_confirm" 
                            required autocomplete="new-password" placeholder="Повторіть пароль">
                 </div>
@@ -75,10 +75,10 @@
 
             <div class="form-group checkbox-group">
                 <input type="checkbox" id="terms" name="terms" required>
-                <label for="terms" class="inline-label">Я погоджуюсь з умовами</label>
+                <label for="terms" class="inline-label">Я погоджуюсь з правилами користування бібліотекою</label>
             </div>
 
-            <button type="submit">Зареєструватися</button>
+            <button type="submit">Отримати квиток</button>
         </form>
     </div>
 </body>
